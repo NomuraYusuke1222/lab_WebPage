@@ -1,0 +1,25 @@
+# タスクリスト: 企業サイト雛形作成 (Next.js + Tailwind + TS)
+
+- [ ] プロジェクト計画と承認
+    - [ ] 実装計画書 (`docs/implementation_plan.md`) の作成
+    - [ ] ユーザー承認
+- [ ] プロジェクト初期化
+    - [ ] Next.js アプリケーションの作成 (TypeScript, Tailwind CSS)
+    - [ ] 不要な初期ファイルのクリーンアップ
+- [ ] 設定調整
+    - [ ] `next.config.js` の設定 (Static Export, Base Path)
+    - [ ] Tailwind CSS の設定 (テーマカラー、フォント等)
+    - [ ] SEO設定 (Metadata)
+- [ ] コンポーネント実装
+    - [ ] レイアウト (Header, Footer)
+    - [ ] 共通 UI コンポーネント (Button, Card, Section)
+- [ ] ページ実装
+    - [ ] トップページ (Hero, Features, News)
+    - [ ] 会社概要 (About)
+    - [ ] お問い合わせ (Contact)
+- [ ] GitHub Pages デプロイ設定
+    - [ ] GitHub Actions ワークフローの作成
+    - [ ] デプロイ手順のドキュメント化
+- [ ] 動作確認と修正
+    - [ ] ローカルビルド確認
+    - [ ] `docs/walkthrough.md` の作成
